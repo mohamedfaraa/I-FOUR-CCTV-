@@ -1,0 +1,14 @@
+{
+  "name": "ifour-cctv-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "I FOUR CCTV responsive platform starter",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}
