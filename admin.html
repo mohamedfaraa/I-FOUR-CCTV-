@@ -1,1 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I FOUR CCTV | Super Admin</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
 
+<body>
+
+<div class="admin-dashboard">
+
+  <aside class="admin-sidebar">
+    <h2>I FOUR <span style="color:#3988ff">CCTV</span></h2>
+    <p>SUPER ADMIN</p>
+
+    <nav>
+      <a href="#dashboard" class="active">Dashboard</a>
+      <a href="#customers">Customers</a>
+      <a href="#cameras">Camera Management</a>
+      <a href="#staff">Staff Management</a>
+      <a href="#payments">Payments</a>
+      <a href="#security">Security Logs</a>
+      <a href="/">Main Website</a>
+    </nav>
+  </aside>
+
+  <main class="admin-main">
+
+    <header class="admin-topbar">
+      <div>
+        <h1>Super Admin Dashboard</h1>
+        <p>Welcome to I FOUR CCTV Control Center</p>
+      </div>
+      <button class="admin-btn" id="adminLogout">Logout</button>
+    </header>
+
+    <section id="dashboard">
+      <div class="admin-stats">
+
+        <div class="admin-stat">
+          <span>Total Customers</span>
+          <h2>0</h2>
+        </div>
+
+        <div class="admin-stat">
+          <span>Pending Approvals</span>
+          <h2>0</h2>
+        </div>
+
+        <div class="admin-stat">
+          <span>Connected Cameras</span>
+          <h2>0</h2>
+        </div>
+
+        <div class="admin-stat">
+          <span>Total Revenue</span>
+          <h2>LKR 0</h2>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="admin-card" id="customers">
+      <h2>Customer Management</h2>
+      <p>Manage customer registrations and account approvals.</p>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Customer</th>
+              <th>Email</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>No customers loaded</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="admin-card" id="cameras">
+      <h2>Camera Management</h2>
+      <p>IP Camera / DVR / NVR management area.</p>
+      <p>No cameras loaded yet.</p>
+    </section>
+
+    <section class="admin-card" id="staff">
+      <h2>Staff Management</h2>
+      <p>Staff account management area.</p>
+    </section>
+
+    <section class="admin-card" id="payments">
+      <h2>Payments & Subscriptions</h2>
+      <p>Payment and subscription management area.</p>
+    </section>
+
+    <section class="admin-card" id="security">
+      <h2>Security & Audit Logs</h2>
+      <p>Admin activity monitoring area.</p>
+    </section>
+
+    <footer>
+      <p>© 2026 I FOUR CCTV. All Rights Reserved.</p>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+document.getElementById("adminLogout").addEventListener("click", async () => {
+  alert("Admin logout will be connected after secure authentication setup.");
+});
+</script>
+
+</body>
+</html>
